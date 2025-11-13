@@ -29,7 +29,7 @@ function App() {
 
     try {
       const res = await fetch(
-        'https://rajat567-blip-captioning-app.hf.space/caption',
+        'https://rajat567-aiimagecaptioner.hf.space/caption',
         {
           method: 'POST',
           body: formData,
